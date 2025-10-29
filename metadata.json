@@ -1,0 +1,5 @@
+{
+  "name": "ESP8266 Water Tank Monitor",
+  "description": "A web application to visualize data from an ESP8266-powered water tank sensor via the Web Serial API. It features an animated dashboard, real-time metrics, and historical data graphs.",
+  "requestFramePermissions": []
+}
